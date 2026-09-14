@@ -63,7 +63,7 @@ pub const Parser = struct {
             // Option parsing was explicitly stopped using `--`
             _ = p.next();
             return false;
-        } else if (!mem.startsWith(u8, next_arg, "--")) {
+        } else if (!mem.startsWith(u8, next_arg, "-")) {
             // The next argument is not an option/flag
             return false;
         }
